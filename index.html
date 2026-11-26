@@ -50,17 +50,19 @@ h1,h2,h3{text-wrap:balance;margin:0;font-weight:400}
 .panel{display:grid;gap:1rem;align-content:start;padding-block:2.5rem 1rem}
 .story{min-width:0;display:grid;gap:4.5rem;padding-block:2.5rem 1rem}
 @media (min-width:960px){
-  .shell{grid-template-columns:21rem 1fr;gap:6rem;padding-inline:1rem}
-  .shell .panel{position:sticky;top:0;min-height:100vh;max-height:100vh;overflow-y:auto;scrollbar-width:none;align-content:center;padding-block:2rem;gap:.9rem}
+  .shell{grid-template-columns:24rem 1fr;gap:5rem;padding-inline:1rem}
+  .shell .panel{align-self:start;padding-block:6rem 2rem;gap:.9rem}
   .shell .story{padding-block:6rem 3rem;gap:5.5rem}
 }
-@media (min-width:960px) and (max-height:720px){.shell .panel{position:static;min-height:0;max-height:none}}
+/* pin the profile only when the whole column fits on screen */
+@media (min-width:960px) and (min-height:900px){.shell .panel{position:sticky;top:0;padding-block:4.5rem 2rem}}
 
 /* Profile column */
-.photo{margin:0;width:min(15rem,70vw);aspect-ratio:4/5;max-width:100%;border-radius:6px;overflow:hidden;background:var(--surface)}
-.photo img{width:100%;height:100%;object-fit:cover}
-@media (min-width:960px){.photo{width:11.5rem}}
-.panel h1{font:400 clamp(2.6rem,9vw,3.4rem)/1 var(--serif);letter-spacing:-.01em;margin-top:.6rem}
+.photo{margin:0;width:min(15rem,70vw);max-width:100%;flex:none}
+.photo img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:8px;background:var(--surface)}
+@media (min-width:960px){.photo{width:13rem}}
+.panel h1{font:400 clamp(2.6rem,9vw,3.1rem)/1.02 var(--serif);letter-spacing:-.01em;margin-top:.9rem}
+.panel > *{min-height:auto}
 .role{font-weight:500}
 .role span{display:block;color:var(--muted);font-weight:400;font-size:.92rem}
 .intro{color:var(--muted);max-width:30rem}
