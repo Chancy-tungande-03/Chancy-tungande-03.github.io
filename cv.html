@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CV · Chancy Tung'ande</title>
+<meta name="description" content="CV of Chancy Tung'ande, BSc (Hons) Computing (Information Systems) student at the University of Greenwich (NACIT, Lilongwe).">
+<meta name="theme-color" content="#0c0e13">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230c0e13'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' text-anchor='middle' fill='%23ecebe6'%3ECT%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Same palette and type as index.html. On screen: dark. In print: black on white, fits two A4 pages. */
+:root{
+  --bg:#0c0e13;--surface:#13161d;--line:#242833;--ink:#ecebe6;--muted:#999ba5;--accent:#a9b4f5;
+  --serif:"Instrument Serif",Georgia,"Times New Roman",serif;
+  --sans:"Inter","Segoe UI",system-ui,-apple-system,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 .98rem/1.65 var(--sans);
+  padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+a{color:inherit;text-decoration-color:var(--line);text-underline-offset:3px}
+a:hover{text-decoration-color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-weight:400;text-wrap:balance}
+.page{max-width:48rem;margin:0 auto;padding:2.5rem 0 4rem;display:grid;gap:2.5rem}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem;align-items:center}
+.back{font:500 .7rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-decoration:none}
+.back:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.6rem .95rem;border-radius:6px;cursor:pointer;
+  font:500 .86rem/1 var(--sans);border:1px solid var(--ink);background:var(--ink);color:var(--bg)}
+.btn:hover{background:#fff}
+header h1{font:400 clamp(2.6rem,9vw,3.4rem)/1.02 var(--serif);letter-spacing:-.01em}
+header .role{font-weight:500;margin-top:.6rem}
+.contact{display:flex;flex-wrap:wrap;gap:.35rem 1.25rem;margin-top:.8rem;color:var(--muted);font-size:.9rem}
+.label{display:block;font:500 .7rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--accent);
+  padding-bottom:.75rem;border-bottom:1px solid var(--line);margin-bottom:1rem}
+.summary{color:var(--muted);max-width:40rem}
+.item{display:grid;grid-template-columns:8.5rem 1fr;gap:1.25rem;padding:.2rem 0 1.1rem}
+.when{font:500 .72rem/1.9 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.item h3{font:500 1rem/1.45 var(--sans)}
+.item .sub{color:var(--muted);font-size:.92rem}
+.item ul{margin:.4rem 0 0;padding-left:1.1rem;color:var(--muted)}
+.item li{margin:.15rem 0}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.5rem;list-style:none;padding:0}
+.tags li{font:500 .72rem/1 var(--mono);padding:.4rem .55rem;border:1px solid var(--line);border-radius:4px;color:var(--muted)}
+.skills{display:grid;grid-template-columns:8.5rem 1fr;gap:.6rem 1.25rem}
+.skills dt{font:500 .72rem/1.9 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.skills dd{margin:0}
+@media (max-width:560px){.item,.skills{grid-template-columns:1fr;gap:.2rem}.skills dd{margin-bottom:.6rem}}
+@media print{
+  :root{--bg:#fff;--ink:#111;--muted:#444;--line:#ccc;--accent:#2a3a9c;color-scheme:light}
+  body{font-size:10pt;line-height:1.45;padding:0}
+  .page{padding:0;gap:1.1rem;max-width:none}
+  .top{display:none}
+  header h1{font-size:26pt}
+  .item{grid-template-columns:7rem 1fr;padding-bottom:.6rem;break-inside:avoid}
+  .skills{grid-template-columns:7rem 1fr}
+  a{text-decoration:none}
+  @page{size:A4;margin:14mm 16mm}
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+<div class="top">
+  <a class="back" href="./">&larr; Back to site</a>
+  <button class="btn" type="button" onclick="window.print()">Download PDF</button>
+</div>
+
+<header>
+  <h1>Chancy Tung'ande</h1>
+  <p class="role">BSc (Hons) Computing (Information Systems) student</p>
+  <p class="contact">
+    <span>Lilongwe, Malawi</span>
+    <a href="mailto:tungandechancy@gmail.com">tungandechancy@gmail.com</a>
+    <a href="https://www.linkedin.com/in/chancy-tungande/">linkedin.com/in/chancy-tungande</a>
+    <a href="https://github.com/Chancy-tungande-03">github.com/Chancy-tungande-03</a>
+    <a href="https://chancy-tungande-03.github.io">chancy-tungande-03.github.io</a>
+  </p>
+</header>
+
+<section aria-labelledby="s-profile">
+  <h2 class="label" id="s-profile">Profile</h2>
+  <p class="summary">Computing student at the University of Greenwich, taught at NACIT in Lilongwe, with a completed NCC Education Level 5 Diploma in Computing with Business Management. I've built a full-stack marketplace app (Flutter, Node.js, MySQL), designed a smartwatch prototype in Figma and built a content-managed SharePoint site for a client brief. Currently learning Python. Looking for internships, graduate roles and project work in software development and information systems.</p>
+</section>
+
+<section aria-labelledby="s-edu">
+  <h2 class="label" id="s-edu">Education</h2>
+  <div class="item">
+    <span class="when">2026 – 2027</span>
+    <div>
+      <h3>BSc (Hons) Computing (Information Systems)</h3>
+      <p class="sub">University of Greenwich, taught at NACIT, Lilongwe</p>
+      <ul>
+        <li>Human-Computer Interaction (COMP1649)</li>
+        <li>Information and Content Management (COMP1643)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="item">
+    <span class="when">2025 – 2026</span>
+    <div>
+      <h3>Level 5 Diploma in Computing with Business Management</h3>
+      <p class="sub">NCC Education · Completed</p>
+      <ul><li>Final project: Crop Connect (below)</li></ul>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="s-proj">
+  <h2 class="label" id="s-proj">Projects</h2>
+  <div class="item">
+    <span class="when">May 2026</span>
+    <div>
+      <h3>Crop Connect</h3>
+      <p class="sub">Diploma final project · NCC Education</p>
+      <ul>
+        <li>Marketplace app where farmers in Malawi list produce and sell straight to buyers, without a middleman.</li>
+        <li>Flutter front end, Node.js REST API and MySQL database, with JWT logins for farmers and buyers.</li>
+      </ul>
+      <ul class="tags"><li>Flutter</li><li>Node.js</li><li>MySQL</li><li>JWT</li><li>REST APIs</li></ul>
+    </div>
+  </div>
+  <div class="item">
+    <span class="when">Nov 2026</span>
+    <div>
+      <h3>Sea debris reporter</h3>
+      <p class="sub">HCI prototype (COMP1649) · University of Greenwich</p>
+      <ul><li>Figma prototype of a smartwatch and phone app that lets sailors spot and report floating debris, scanning the water around the boat the way sonar does.</li></ul>
+      <ul class="tags"><li>Figma</li><li>Prototyping</li><li>UX</li></ul>
+    </div>
+  </div>
+  <div class="item">
+    <span class="when">Nov 2026</span>
+    <div>
+      <h3>SharePoint site for Qrolic Technologies</h3>
+      <p class="sub">Information and Content Management (COMP1643) · University of Greenwich</p>
+      <ul><li>Content-managed SharePoint site for Qrolic Technologies, a WordPress agency in Rajkot, India, presented in a recorded video walkthrough.</li></ul>
+      <ul class="tags"><li>SharePoint</li><li>CMS</li><li>Information architecture</li></ul>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="s-skills">
+  <h2 class="label" id="s-skills">Skills</h2>
+  <dl class="skills">
+    <dt>Development</dt><dd>Flutter, Node.js, MySQL, REST APIs, JWT authentication, Git and GitHub</dd>
+    <dt>Design</dt><dd>Figma, prototyping, user experience, human-computer interaction</dd>
+    <dt>Content &amp; IS</dt><dd>Microsoft SharePoint, content management systems, information architecture</dd>
+    <dt>Learning</dt><dd>Python (Mimo; Dr Angela Yu's 100 Days of Code on Udemy)</dd>
+    <dt>Tools</dt><dd>Claude: I use and test Claude skills to automate study and content work</dd>
+  </dl>
+</section>
+
+</div>
+</body>
+</html>
