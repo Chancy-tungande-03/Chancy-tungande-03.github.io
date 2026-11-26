@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chancy Tung'ande</title>
+<meta name="description" content="Information Systems student at the University of Greenwich (NACIT, Lilongwe). I build apps, design interfaces and use AI to automate life.">
+<meta name="theme-color" content="#0c0e13">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chancy-tungande-03.github.io/">
+<meta property="og:title" content="Chancy Tung'ande">
+<meta property="og:description" content="Information Systems student. Building with AI, sharing the journey.">
+<meta property="og:image" content="https://chancy-tungande-03.github.io/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230c0e13'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' text-anchor='middle' fill='%23ecebe6'%3ECT%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: editorial two-column. Desktop = sticky profile column (photo, name, nav, links) + reading column.
+   Phone = stacked. One accent (soft indigo) used only for labels, links and the "now" marker. No gradients, no glow. */
+:root{
+  --bg:#0c0e13;
+  --surface:#13161d;
+  --line:#242833;
+  --ink:#ecebe6;
+  --muted:#999ba5;
+  --accent:#a9b4f5;
+  --serif:"Instrument Serif",Georgia,"Times New Roman",serif;
+  --sans:"Inter","Segoe UI",system-ui,-apple-system,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+  color-scheme:dark;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.7 var(--sans);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration-color:var(--line);text-underline-offset:3px}
+a:hover{text-decoration-color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+p{margin:0}
+h1,h2,h3{text-wrap:balance;margin:0;font-weight:400}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;z-index:5;background:var(--surface);padding:.5rem 1rem}
+
+.shell{max-width:70rem;margin:0 auto;display:grid;grid-template-columns:1fr}
+.panel{display:grid;gap:1rem;align-content:start;padding-block:2.5rem 1rem}
+.story{min-width:0;display:grid;gap:4.5rem;padding-block:2.5rem 1rem}
+@media (min-width:960px){
+  .shell{grid-template-columns:21rem 1fr;gap:6rem;padding-inline:1rem}
+  .shell .panel{position:sticky;top:0;min-height:100vh;max-height:100vh;overflow-y:auto;scrollbar-width:none;align-content:center;padding-block:2rem;gap:.9rem}
+  .shell .story{padding-block:6rem 3rem;gap:5.5rem}
+}
+@media (min-width:960px) and (max-height:720px){.shell .panel{position:static;min-height:0;max-height:none}}
+
+/* Profile column */
+.photo{margin:0;width:min(15rem,70vw);aspect-ratio:4/5;max-width:100%;border-radius:6px;overflow:hidden;background:var(--surface)}
+.photo img{width:100%;height:100%;object-fit:cover}
+@media (min-width:960px){.photo{width:11.5rem}}
+.panel h1{font:400 clamp(2.6rem,9vw,3.4rem)/1 var(--serif);letter-spacing:-.01em;margin-top:.6rem}
+.role{font-weight:500}
+.role span{display:block;color:var(--muted);font-weight:400;font-size:.92rem}
+.intro{color:var(--muted);max-width:30rem}
+.motto{font:italic 400 1.15rem/1.3 var(--serif);color:var(--accent)}
+.nav{display:none}
+@media (min-width:960px){
+  .nav{display:grid;gap:0;margin:.6rem 0;list-style:none;padding:0}
+  .nav a{display:flex;align-items:center;gap:.85rem;text-decoration:none;font:500 .68rem/2 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);width:max-content}
+  .nav a::before{content:"";width:1.75rem;height:1px;background:currentColor;transition:width .2s}
+  .nav a:hover,.nav a.on{color:var(--ink)}
+  .nav a:hover::before,.nav a.on::before{width:3.25rem}
+}
+.links{display:flex;flex-wrap:wrap;gap:.5rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.6rem .95rem;border-radius:6px;text-decoration:none;
+  font:500 .86rem/1 var(--sans);border:1px solid var(--line);color:var(--ink);background:transparent;transition:border-color .15s,background .15s}
+.btn:hover{border-color:#3a3f4d;background:var(--surface)}
+.btn.solid{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.solid:hover{background:#fff}
+.btn svg{width:1rem;height:1rem;flex:none}
+
+/* Reading column */
+.label{display:block;font:500 .7rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:1rem}
+h2{font:400 clamp(1.9rem,5vw,2.4rem)/1.1 var(--serif);margin-bottom:1.5rem}
+section{scroll-margin-top:2rem}
+.lede{font-size:1.08rem;color:var(--ink);max-width:38rem}
+.prose{display:grid;gap:1rem;color:var(--muted);max-width:38rem}
+.prose b{color:var(--ink);font-weight:500}
+
+.about{display:grid;grid-template-columns:1fr 10rem;gap:2rem;align-items:start}
+.about figure{margin:0}
+.about figure img{border-radius:6px;aspect-ratio:4/5;object-fit:cover}
+.about figcaption{font:400 .7rem/1.4 var(--mono);color:var(--muted);margin-top:.5rem}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:.45rem 1.25rem;margin:1.25rem 0 0;font-size:.92rem}
+.facts dt{font:500 .7rem/1.9 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.facts dd{margin:0;min-width:0}
+
+.rows{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:9rem 1fr;gap:1.5rem;padding:1.15rem 0;border-bottom:1px solid var(--line)}
+.row h3{font:500 .72rem/1.8 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.row p{min-width:0;color:var(--muted)}
+.row p b{color:var(--ink);font-weight:500}
+
+.journey{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.journey li{display:grid;grid-template-columns:9rem 1fr;gap:1.5rem;padding:1.15rem 0;border-bottom:1px solid var(--line)}
+.when{font:500 .72rem/1.8 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.journey li.now .when{color:var(--accent)}
+.journey li.now .when::before{content:"";display:inline-block;width:.45rem;height:.45rem;border-radius:50%;background:var(--accent);margin-right:.5rem;vertical-align:.1em}
+.journey h3{font:500 1rem/1.4 var(--sans);margin-bottom:.2rem}
+.journey p{color:var(--muted)}
+
+.work{display:grid;gap:1rem}
+.project{border:1px solid var(--line);border-radius:8px;padding:1.5rem;display:grid;gap:.8rem;transition:border-color .15s}
+.project:hover{border-color:#3a3f4d}
+.project.feature{grid-template-columns:1fr auto;gap:2rem;align-items:center}
+.project .body{display:grid;gap:.8rem;min-width:0}
+.project h3{font:400 1.7rem/1.1 var(--serif)}
+.meta{font:400 .72rem/1.5 var(--mono);color:var(--muted);letter-spacing:.04em}
+.project p{color:var(--muted)}
+.stack{display:flex;flex-wrap:wrap;gap:.35rem 1rem;list-style:none;padding:0;margin:0;font:400 .76rem/1.6 var(--mono);color:var(--ink)}
+.academic{font:400 .76rem/1.5 var(--mono);color:var(--muted);border-top:1px dashed var(--line);padding-top:.8rem;word-break:break-all}
+.academic a{color:var(--accent)}
+.shots{display:flex;gap:.6rem}
+.shots img{width:7.4rem;border-radius:10px;border:1px solid var(--line)}
+.shots img+img{margin-top:1.5rem}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+
+.faith{display:grid;grid-template-columns:11rem 1fr;gap:2rem;align-items:center}
+.faith figure{margin:0}
+.faith figure img{border-radius:6px;aspect-ratio:4/5;object-fit:cover}
+.verse blockquote{margin:0;font:italic 400 clamp(1.5rem,4vw,2rem)/1.3 var(--serif);color:var(--ink)}
+.verse cite{display:block;margin-top:1rem;font:500 .72rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-style:normal}
+.verse p{margin-top:1.25rem;color:var(--muted);max-width:34rem}
+.likes{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;list-style:none;padding:1.25rem 0 0;margin:1.75rem 0 0;border-top:1px solid var(--line);font-size:.92rem;color:var(--muted)}
+.likes b{color:var(--ink);font-weight:500}
+
+.mails{display:grid;gap:.6rem;max-width:34rem;margin-top:1.5rem}
+.mail{display:grid;grid-template-columns:6.5rem 1fr auto;gap:1rem;align-items:center;padding:.85rem 1rem;border:1px solid var(--line);border-radius:8px}
+.mail span{font:500 .68rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.mail a{font:500 .95rem/1.3 var(--sans);text-decoration:none;min-width:0;word-break:break-all}
+.mail a:hover{color:var(--accent)}
+.mail button{font:500 .78rem/1 var(--sans);padding:.5rem .75rem;border-radius:6px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.mail button:hover{background:var(--surface)}
+footer{font:400 .72rem/1.6 var(--mono);color:var(--muted);padding-block:1rem 2.5rem;border-top:1px solid var(--line)}
+
+@media (max-width:640px){
+  .about{grid-template-columns:1fr}
+  .about figure{max-width:12rem}
+  .row,.journey li{grid-template-columns:1fr;gap:.2rem}
+  .project.feature{grid-template-columns:1fr}
+  .shots img{width:46%}
+  .pair{grid-template-columns:1fr}
+  .faith{grid-template-columns:1fr}
+  .faith figure{max-width:14rem}
+  .mail{grid-template-columns:1fr auto;gap:.35rem 1rem}
+  .mail span{grid-column:1/-1}
+}
+@media (prefers-reduced-motion:reduce){.btn,.project,.nav a::before{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+<div class="shell">
+
+<header class="panel">
+  <figure class="photo"><img src="img/chancy-suit.jpg" alt="Chancy Tung'ande in a plum suit" width="640" height="800" fetchpriority="high"></figure>
+  <h1>Chancy Tung'ande</h1>
+  <p class="role">Information Systems student, building with AI<span>University of Greenwich · NACIT, Lilongwe, Malawi</span></p>
+  <p class="intro">I build apps, design interfaces and use AI to automate the boring parts of life.</p>
+  <p class="motto">Christ be magnified in me.</p>
+  <nav aria-label="Sections"><ul class="nav">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">What I do</a></li>
+    <li><a href="#journey">Journey</a></li>
+    <li><a href="#work">Projects</a></li>
+    <li><a href="#faith">Faith</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul></nav>
+  <div class="links">
+    <a class="btn solid" href="#contact">Get in touch</a>
+    <a class="btn" href="https://github.com/Chancy-tungande-03" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>GitHub</a>
+    <a class="btn" href="https://www.instagram.com/chancy_tungande_03/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Instagram</a>
+  </div>
+</header>
+
+<main class="story">
+
+<section id="about" aria-labelledby="about-h">
+  <span class="label">About</span>
+  <h2 id="about-h">Hi, I'm Chancy.</h2>
+  <div class="about">
+    <div>
+      <div class="prose">
+        <p class="lede">Most days you'll find me with a backpack, a laptop and a new Claude skill to try.</p>
+        <p>I've finished my <b>Level 5 Diploma in Computing with Business Management</b> and I'm now on the <b>BSc (Hons) Computing (Information Systems)</b> with the University of Greenwich, taught at NACIT in Lilongwe.</p>
+        <p>I like building things people use. <b>Crop Connect</b> was my first real one, an app that lets farmers in Malawi skip the middlemen and sell straight to buyers at a fair price. Now it's Python, every day. I post what I learn on Instagram so the next person starts with less guesswork.</p>
+      </div>
+      <dl class="facts">
+        <dt>Based in</dt><dd>Lilongwe, Malawi</dd>
+        <dt>Studying</dt><dd>BSc (Hons) Computing (Information Systems)</dd>
+        <dt>Building with</dt><dd>Flutter, Node.js, MySQL, Figma, Claude</dd>
+        <dt>Learning</dt><dd>Python</dd>
+      </dl>
+    </div>
+    <figure><img src="img/chancy-dev.jpg" alt="Chancy smiling, wearing a backpack" width="640" height="800" loading="lazy"><figcaption>On campus</figcaption></figure>
+  </div>
+</section>
+
+<section id="skills" aria-labelledby="skills-h">
+  <span class="label">What I do</span>
+  <h2 id="skills-h">Things I can build for you</h2>
+  <div class="rows">
+    <div class="row"><h3>Mobile apps</h3><p>I built Crop Connect end to end: <b>Flutter</b> screens, a <b>Node.js</b> API, a <b>MySQL</b> database and JWT logins.</p></div>
+    <div class="row"><h3>UI / UX design</h3><p>I sketch the flow first, then prototype it in <b>Figma</b>. My last one paired a smartwatch with a phone.</p></div>
+    <div class="row"><h3>Content systems</h3><p>I rebuilt a web agency's site on <b>SharePoint</b> and planned how its content gets created, approved and published.</p></div>
+    <div class="row"><h3>Python</h3><p>Working through <b>100 Days of Code</b> with Dr Angela Yu on Udemy and practising daily on Mimo.</p></div>
+    <div class="row"><h3>AI + Claude</h3><p>I install and test <b>Claude skills</b> to automate my studies, my content and my day. If a new tool drops, I'm trying it that week.</p></div>
+  </div>
+</section>
+
+<section id="journey" aria-labelledby="journey-h">
+  <span class="label">Journey</span>
+  <h2 id="journey-h">From first project to now</h2>
+  <ol class="journey">
+    <li><span class="when">Completed</span><div><h3>Level 5 Diploma in Computing with Business Management</h3><p>NCC Education, NACIT. Learned to plan, budget and manage IT projects, not just code them.</p></div></li>
+    <li><span class="when">May 2026</span><div><h3>Shipped Crop Connect</h3><p>My final diploma project. A marketplace where small-scale farmers in Malawi sell straight to buyers, without middlemen.</p></div></li>
+    <li><span class="when">2026</span><div><h3>Started the BSc (Hons) Computing (Information Systems)</h3><p>University of Greenwich, taught at NACIT, Lilongwe.</p></div></li>
+    <li><span class="when">Nov 2026</span><div><h3>Designed a sea debris reporter</h3><p>A smartwatch and phone prototype for sailors. The watch scans the area the way sonar does, then sends a photo, the location and the time to the authorities.</p></div></li>
+    <li><span class="when">Nov 2026</span><div><h3>Built the Qrolic Technologies site</h3><p>A content-managed site for a WordPress agency from Rajkot, India, for my Information and Content Management module. I presented it on video.</p></div></li>
+    <li class="now"><span class="when">Now</span><div><h3>Python every day, Claude skills every week</h3><p>Learning Python and building a toolkit of Claude skills to automate every part of my life.</p></div></li>
+    <li><span class="when">Next</span><div><h3>Ship things people use</h3><p>And share every step on Instagram.</p></div></li>
+  </ol>
+</section>
+
+<section id="work" aria-labelledby="work-h">
+  <span class="label">Projects</span>
+  <h2 id="work-h">Selected work</h2>
+  <div class="work">
+    <article class="project feature">
+      <div class="body">
+        <span class="meta">Mobile app · Diploma final project · 2026</span>
+        <h3>Crop Connect</h3>
+        <p>Farmers list crops with a price and quantity. Buyers search by name, category or location, message the farmer and pay in the app. Prices are in Malawi kwacha.</p>
+        <ul class="stack"><li>Flutter</li><li>Node.js</li><li>MySQL</li><li>JWT auth</li></ul>
+      </div>
+      <div class="shots">
+        <img src="img/crop-connect-market.jpg" alt="Crop Connect marketplace screen listing pineapples and tomatoes with prices in MWK" width="480" height="888" loading="lazy">
+        <img src="img/crop-connect-products.jpg" alt="Crop Connect farmer's My Products screen with edit and mark-sold controls" width="480" height="888" loading="lazy">
+      </div>
+    </article>
+    <div class="pair">
+      <article class="project">
+        <span class="meta">Prototype · COMP1649 HCI &amp; Design · 2026</span>
+        <h3>Sea debris reporter</h3>
+        <p>A watch app and a phone app that work together. One scan, one tap, and the report reaches the people who can clean it up.</p>
+        <ul class="stack"><li>Figma</li><li>Watch + phone</li><li>User research</li></ul>
+        <p class="academic">University of Greenwich coursework · <a href="mailto:ct9051y@gre.ac.uk">ct9051y@gre.ac.uk</a></p>
+      </article>
+      <article class="project">
+        <span class="meta">Website · COMP1643 Content Management · 2026</span>
+        <h3>Qrolic Technologies site</h3>
+        <p>An alternative site for a real agency, built to show content types, page templates and a publishing workflow.</p>
+        <ul class="stack"><li>SharePoint</li><li>Content modelling</li><li>Video demo</li></ul>
+        <p class="academic">University of Greenwich coursework · <a href="mailto:ct9051y@gre.ac.uk">ct9051y@gre.ac.uk</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faith" aria-labelledby="faith-h">
+  <span class="label">Faith</span>
+  <h2 id="faith-h">Why I build</h2>
+  <div class="faith">
+    <figure><img src="img/chancy-event.jpg" alt="Chancy in a plum suit beside a white floral arch" width="640" height="800" loading="lazy"></figure>
+    <div class="verse">
+      <blockquote>"...so now also Christ shall be magnified in my body, whether it be by life, or by death."</blockquote>
+      <cite>Philippians 1:20 · KJV</cite>
+      <p>The line in my bio comes from "Christ Be Magnified" by Cody Carnes. Code, study, football or gaming, I want Him seen in all of it.</p>
+    </div>
+  </div>
+  <ul class="likes">
+    <li><b>Music</b> · worship and every genre</li>
+    <li><b>Football</b></li>
+    <li><b>Reading</b> · and Bible study</li>
+    <li><b>Gaming</b></li>
+  </ul>
+</section>
+
+<section id="contact" aria-labelledby="contact-h">
+  <span class="label">Contact</span>
+  <h2 id="contact-h">Let's build something.</h2>
+  <p class="lede">Want to work together, talk tech or just say hi? Email me.</p>
+  <div class="mails">
+    <div class="mail"><span>Personal</span><a id="m1" href="mailto:tungandechancy@gmail.com">tungandechancy@gmail.com</a><button type="button" data-copy="m1">Copy</button></div>
+    <div class="mail"><span>Academic</span><a id="m2" href="mailto:ct9051y@gre.ac.uk">ct9051y@gre.ac.uk</a><button type="button" data-copy="m2">Copy</button></div>
+  </div>
+</section>
+
+<footer>© 2026 Chancy Tung'ande · Soli Deo gloria</footer>
+</main>
+</div>
+<script>
+document.querySelectorAll('[data-copy]').forEach(function(b){
+  b.addEventListener('click',function(){
+    var el=document.getElementById(b.dataset.copy),t=el.textContent;
+    function done(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1800)}
+    function sel(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Ctrl+C'}
+    if(navigator.clipboard){navigator.clipboard.writeText(t).then(done,sel)}else{sel()}
+  });
+});
+if('IntersectionObserver' in window){
+  var links={};document.querySelectorAll('.nav a').forEach(function(a){links[a.getAttribute('href').slice(1)]=a});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){for(var k in links)links[k].classList.toggle('on',k===e.target.id)}})},{rootMargin:'-40% 0px -55% 0px'});
+  document.querySelectorAll('main section').forEach(function(s){io.observe(s)});
+}
+</script>
+</body>
+</html>
